@@ -5,7 +5,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 
-const FAL_KEY = "da50f91d-c96c-49e9-af4d-04d3471a3953:ec20f99b08ad9c407a1ddb83f17ca1cc";
+const FAL_KEY = process.env.FAL_KEY;
 const FAL_HUNYUAN_API_URL = "https://queue.fal.run/fal-ai/hunyuan3d/v2/multi-view";
 
 const App = () => {

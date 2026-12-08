@@ -15,6 +15,6 @@ View your app in AI Studio: https://ai.studio/apps/drive/1w1qmtb96raHlQOQIfjDJ_d
 
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+2. In `.env.local`, set `GEMINI_API_KEY` to your Gemini API key and `FAL_KEY` to your fal.ai API key
 3. Run the app:
    `npm run dev`
